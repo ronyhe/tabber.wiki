@@ -1,5 +1,5 @@
 ## General
-Tabber is a simple libgdx InputProcessor that encapsulates the mechanism of cycling through actor with the TAB KEY. Just like web forms and other 2D UIs.
+Tabber is a libgdx InputProcessor that encapsulates the mechanism of cycling through actor with the TAB KEY. Just like web forms and other 2D UIs.
 
 ## Usage
     // 1
